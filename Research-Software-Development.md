@@ -3,7 +3,7 @@ So you want to develop convienient sofware tools to make your life easier as a r
 
 * [Coderefinery](https://coderefinery.org/) offers a lot of lessons on various topics on research software development such as version control, automated testing, modular code development and writing documentation.
 
-## Usefull libraries:
+## Usefull Python libraries:
 
 * [Pandas](https://pandas.pydata.org/docs/) mainly used for data analysis e.g. reading and modifying excel files, vizualizing data and statistical operations.
 * [Numpy](https://numpy.org/doc/1.26/) provides different data structures such as multidimensional arrays, matrices and mathematical calculations such as fourier transforms, linear algebra and statistical operations.
