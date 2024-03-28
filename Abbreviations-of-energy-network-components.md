@@ -27,6 +27,6 @@ RES           | [Renewable Energy Sources](https://en.wikipedia.org/wiki/Renewab
 RR            | [Replacement Reserves](https://energyknowledgebase.com/topics/replacement-reserve.asp)
 SFR           | [Secondary Frequency Response](https://en.wikipedia.org/wiki/Power_system_operations_and_control)
 SoC           | [State of Charge](https://en.wikipedia.org/wiki/State_of_charge)
-TSO           | [Transmission System Operators](https://en.wikipedia.org/wiki/Transmission_system_operatorwar)
+TSO           | [Transmission System Operators](https://en.wikipedia.org/wiki/Transmission_system_operator)
 WKK           | [Warmtekrachtkoppeling](https://en.wikipedia.org/wiki/Cogeneration)
 WT            | [Wind Turbine](https://en.wikipedia.org/wiki/Wind_turbine)
