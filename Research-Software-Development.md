@@ -50,7 +50,7 @@ New repositories can be created as an empty project or with a template. Please r
 1. Go to settings
 2. Go to branches
 3. Press: "Add branch protection rule"
-4. In the "Branch name pattern" section fill in main
+4. In the "Branch name pattern" section fill in "main"
 5. Check the "Require a pull request before merging" check box
 6. Check the "Do not allow bypassing the above settings" check box
 7. Press the "create" button
