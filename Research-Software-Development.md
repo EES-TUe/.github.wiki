@@ -54,3 +54,4 @@ New repositories can be created as an empty project or with a template. Please r
 5. Check the "Require a pull request before merging" check box
 6. Check the "Do not allow bypassing the above settings" check box
 7. Press the "create" button
+8. Add the new repository to the [tool list](https://github.com/EES-TUe/.github/wiki/Overview-of-tools-within-the-Organization) in the wiki.
