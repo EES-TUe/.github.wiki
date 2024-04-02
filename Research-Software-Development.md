@@ -29,3 +29,28 @@ When you want to develop new features for a tool feel free to create a new branc
 3. Let the tests run (happens automatically upon creating a pull request)
 4. If the checks in step 2 and 3 pass complete the pull request
 
+### Creating a new repository
+New repositories can be created as an empty project or with a template. Please refer to the below tutorials for creating new repositories.
+
+#### Python projects
+1. Go to the [Python-project-template](https://github.com/EES-TUe/Python-project-template) repository
+2. In the top right corner press the "Use this template" button
+3. Press "Create a new repository" 
+4. Continue from step 3 in the steps in [other projects](#otherprojects)
+
+#### Other projects<a name="otherprojects"></a>
+1. Go to the [Organization's home page](https://github.com/EES-TUe)
+2. In the right pane click "Create new repository"
+3. Fill in the repository details i.e. name, public/private repository and a description
+4. In the owner section change owner to "EES-TUe"
+5. Press the "Create repository" button at the bottom
+6. Continue with the steps in the [all projects](#allprojects)
+
+#### All projects<a name="allprojects"></a>
+1. Go to settings
+2. Go to branches
+3. Press: "Add branch protection rule"
+4. In the "Branch name pattern" section fill in main
+5. Check the "Require a pull request before merging" check box
+6. Check the "Do not allow bypassing the above settings" check box
+7. Press the "create" button
