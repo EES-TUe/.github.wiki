@@ -22,6 +22,11 @@ This Github organizations contains nice tools that might help you with your rese
 * Reviewing pull requests
 * Writing tests
 
+### Building python projects
+To build the python projects locally and be able to import them as a module run the following command inside the repository folder:
+
+`python -m pip install -e ./`
+
 ### Contributing code
 When you want to develop new features for a tool feel free to create a new branch in its repository. Once you've finished your code changes follow the following steps to get the changes into the main branch:
 1. Create a [pull request](https://coderefinery.github.io/git-collaborative/same-repository/)
