@@ -9,6 +9,7 @@ CHP           | [Combined Heat Power](https://en.wikipedia.org/wiki/Cogeneration
 CSP           | [Congestion Service Provider](https://www.tennet.eu/nl/de-elektriciteitsmarkt/nederlandse-markt/marktrollen)
 DER           | [Distributed Energy Resources](https://en.wikipedia.org/wiki/Distributed_generation)
 DG            | [Distributed Generation](https://en.wikipedia.org/wiki/Distributed_generation)
+DNO           | [Distribution Network Operator](https://en.wikipedia.org/wiki/Distribution_network_operator)
 DPV           | [Distributed Photovoltaics](https://en.wikipedia.org/wiki/Photovoltaics)
 DSO           | [Distribution System Operators](https://en.wikipedia.org/wiki/Distribution_network_operator)
 EV            | [Electric Vehicles](https://en.wikipedia.org/wiki/Electric_vehicle)
